@@ -8,6 +8,9 @@
 <meta property="og:title" content="Shamsheer Hussain Syed · Product Manager">
 <meta property="og:description" content="Product Manager with 5+ years in fintech. Shipped features for ICICI Bank's 30M+ user web banking platform. Now applying AI to build better financial products.">
 <meta property="og:image" content="https://shamsheerportfolio.netlify.app/shamsheer.jpg">
+<meta property="og:url" content="https://shamsheerportfolio.netlify.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23162544'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23D8B97A'%3ESH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -232,6 +235,10 @@ button:hover > .plus,button:focus-visible > .plus,[aria-expanded="true"]:hover >
 .flow .fan span{font:500 11px/1.3 var(--mono);letter-spacing:.06em;text-align:center;padding:9px 6px;border:1px dashed var(--brass);border-radius:6px;color:var(--brass-glow)}
 .flow .arrow{height:12px;margin-left:27px;border-left:1px dashed var(--brass)}
 .flow .result{font:500 12px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brass-glow);border-top:1px solid var(--navy-line);padding-top:14px;margin-top:4px}
+.meta .links{display:flex;flex-wrap:wrap;gap:8px 22px}
+.meta .links a{color:var(--brass-glow);font:600 14px/1.4 var(--sans);text-decoration:underline;text-underline-offset:4px}
+.meta .links a:hover{color:var(--on-navy)}
+.meta .note{font-size:13.5px;line-height:1.5;color:var(--on-navy-mute)}
 @media (max-width:860px){.proj{grid-template-columns:1fr}}
 
 /* beyond */
@@ -267,7 +274,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 </style>
 </head>
 <body>
-
 <nav class="top" aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Shamsheer, back to top"><img src="shamsheer.jpg" alt="" width="38" height="38">Shamsheer</a>
@@ -477,7 +483,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 
 <section class="sec projects" id="projects">
   <div class="wrap">
-    <div class="head"><div><p class="label">Projects</p><h2>Building with AI, starting from a real problem.</h2></div><p>Two independent projects: one GenAI product I built and deployed, and one product strategy built from customer interviews.</p></div>
+    <div class="head"><div><p class="label">Projects</p><h2>Building with AI, starting from a real problem.</h2></div><p>Three projects: a GenAI product I built and deployed, and two product strategy projects built from customer research.</p></div>
 
     <article class="proj">
       <div>
@@ -487,6 +493,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
         <div class="meta">
           <div><h4>Use case</h4><p>Product managers who need a fast first draft of a PRD, market sizing, user stories and a risk assessment, then refine it in a live chat.</p></div>
           <div><h4>Tech stack</h4><div class="tags"><span class="tag">LangChain</span><span class="tag">GPT-4o</span><span class="tag">Gemini</span><span class="tag">Llama 3.3 via Groq</span><span class="tag">Streamlit Cloud</span></div></div>
+          <div><h4>Links</h4><div class="links"><a href="https://github.com/shamsheer-tech18/PM_Copilot" target="_blank" rel="noopener">View on GitHub</a></div></div>
         </div>
       </div>
       <div class="flow" aria-label="How PM Copilot works">
@@ -510,6 +517,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
         <div class="meta">
           <div><h4>Use case</h4><p>International students who can't find cultural ingredients nearby, and local grocers who want to reach them.</p></div>
           <div><h4>Deliverables</h4><div class="tags"><span class="tag">PRD</span><span class="tag">Personas</span><span class="tag">15 user stories</span><span class="tag">4-quarter roadmap</span><span class="tag">Year 1 financial model</span></div></div>
+          <div><h4>Links</h4><div class="links"><a href="https://github.com/shamsheer-tech18/ChowPal" target="_blank" rel="noopener">View on GitHub</a></div></div>
         </div>
       </div>
       <div class="flow" aria-label="How ChowPal was built">
@@ -521,6 +529,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
         <div class="arrow"></div>
         <div class="step"><i>4</i><div><b>Plan to build</b><span>Personas, user stories and a 4-quarter roadmap</span></div></div>
         <p class="result">From interviews to a full product package</p>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <p class="idx">03 &middot; B2B product discovery &middot; Team of 5</p>
+        <h3>BinSight</h3>
+        <p>A product concept that helps university facilities teams find where recycling contamination happens, test one fix at a time and see whether it worked.</p>
+        <div class="meta">
+          <div><h4>Use case</h4><p>Campus facilities teams see contamination once a year, so they can't tell which fix worked. BinSight tracks stations and logs each change, with nothing new asked of the person at the bin.</p></div>
+          <div><h4>Deliverables</h4><div class="tags"><span class="tag">PRD</span><span class="tag">OKRs</span><span class="tag">18-month roadmap</span><span class="tag">Software Prototype</span><span class="tag">Hardware Model Design</span></div></div>
+          <div><h4>Links</h4><div class="links"><a href="https://binsightneu.netlify.app/main.dc" target="_blank" rel="noopener">Try the prototype</a><a href="https://github.com/shamsheer-tech18/binSight" target="_blank" rel="noopener">View on GitHub</a></div></div>
+        </div>
+      </div>
+      <div class="flow" aria-label="How BinSight was built">
+        <div class="step"><i>1</i><div><b>Field research</b><span>8 stakeholder interviews and a 46-minute site walk rejected 4 of our own assumptions</span></div></div>
+        <div class="arrow"></div>
+        <div class="step"><i>2</i><div><b>The pivot</b><span>From a self-sorting smart bin to station-level monitoring and fix tracking</span></div></div>
+        <div class="arrow"></div>
+        <div class="step"><i>3</i><div><b>Product definition</b><span>27 requirements and 25 stories, cut to a 9-story MVP, plus an 18-month roadmap</span></div></div>
+        <div class="arrow"></div>
+        <div class="step"><i>4</i><div><b>Test and revise</b><span>5 people tested it: 4 trusted the data, only 2 finished the task, so we made 4 screen fixes</span></div></div>
+        <p class="result">Decision: modify, not continue</p>
       </div>
     </article>
   </div>
